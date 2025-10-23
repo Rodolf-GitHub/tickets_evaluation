@@ -1,0 +1,14 @@
+.env
+*.pyc
+tickets_evaluated.csv
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.github
